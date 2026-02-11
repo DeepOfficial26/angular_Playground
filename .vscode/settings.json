@@ -1,0 +1,6 @@
+{
+  "files.watcherExclude": {
+    "**/.angular/**": true,
+    "**/node_modules/.vite/**": true
+  }
+}
